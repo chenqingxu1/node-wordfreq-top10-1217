@@ -56,3 +56,7 @@ printf 'beta alpha beta gamma alpha beta delta alpha ' | node main.mjs
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+![rank](https://make.fun/badge/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636/chenqingxu1/node-wordfreq-top10-1217/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636/chenqingxu1/node-wordfreq-top10-1217/reward.svg)
